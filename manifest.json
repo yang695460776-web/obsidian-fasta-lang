@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-fasta-lang",
+  "name": "FASTA Language Support",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Adds syntax highlighting for FASTA (.fasta, .fa) code blocks: purple headers, teal sequences",
+  "author": "Claudian",
+  "isDesktopOnly": false
+}
